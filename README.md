@@ -256,11 +256,11 @@ Tampoco hay `console.log`, `any`, estilos en línea ni reglas de lint desactivad
  
 ## Capturas
  
-<!-- Agregá acá las imágenes de la carpeta capturas/, por ejemplo:
+<!-- la carpeta capturas/:
 <p align="center">
-  <img src="capturas/catalogo.png" width="220" />
-  <img src="capturas/detalle.png" width="220" />
-  <img src="capturas/escaner.png" width="220" />
+  <img src="capturas/03-catalogo-con-datos.png" width="220" />
+  <img src="capturas/05-detalle-ficciones.png" width="220" />
+  <img src="capturas/07-reservar-con-ejemplares.png" width="220" />
 </p>
 -->
  
