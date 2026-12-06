@@ -263,7 +263,7 @@ Tampoco hay `console.log`, `any`, estilos en línea ni reglas de lint desactivad
   <img src="capturas/07-reservar-con-ejemplares.png" width="220" />
 </p>
 -->
- 
+ TODO EN LA CARPETA CAPTURAS/
 ---
  
 ## Cómo lo desarrollé
